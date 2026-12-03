@@ -4408,7 +4408,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 46000
+      "price": 45000
     },
     {
       "locIdx": 100,
@@ -4504,7 +4504,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 28000
+      "price": 27000
     },
     {
       "locIdx": 100,
@@ -4812,7 +4812,7 @@ const pricingData = {
     },
     {
       "locIdx": 80,
-      "price": 22000
+      "price": 18000
     },
     {
       "locIdx": 84,
@@ -5182,7 +5182,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 8700
+      "price": 8500
     },
     {
       "locIdx": 100,
@@ -5400,11 +5400,11 @@ const pricingData = {
     },
     {
       "locIdx": 102,
-      "price": 3700
+      "price": 3500
     },
     {
       "locIdx": 113,
-      "price": 3500
+      "price": 4200
     }
   ],
   "Copper": [
@@ -5446,7 +5446,7 @@ const pricingData = {
     },
     {
       "locIdx": 63,
-      "price": 3900
+      "price": 3600
     },
     {
       "locIdx": 64,
@@ -5498,7 +5498,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3600
+      "price": 4200
     }
   ],
   "Corundum": [
@@ -5576,7 +5576,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3500
+      "price": 3900
     }
   ],
   "Hephaestanite": [
@@ -5678,7 +5678,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 5400
+      "price": 5300
     },
     {
       "locIdx": 100,
@@ -5788,7 +5788,7 @@ const pricingData = {
     },
     {
       "locIdx": 63,
-      "price": 5200
+      "price": 5700
     },
     {
       "locIdx": 75,
@@ -5822,7 +5822,7 @@ const pricingData = {
     },
     {
       "locIdx": 9,
-      "price": 3500
+      "price": 2700
     },
     {
       "locIdx": 13,
@@ -6088,7 +6088,7 @@ const pricingData = {
     },
     {
       "locIdx": 51,
-      "price": 3300
+      "price": 3400
     },
     {
       "locIdx": 53,
@@ -6164,7 +6164,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3700
+      "price": 3500
     }
   ],
   "Tin": [
