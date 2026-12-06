@@ -4242,7 +4242,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 140000
+      "price": 130000
     },
     {
       "locIdx": 71,
@@ -4366,7 +4366,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 66000
+      "price": 65000
     },
     {
       "locIdx": 75,
@@ -4404,7 +4404,7 @@ const pricingData = {
     },
     {
       "locIdx": 87,
-      "price": 45000
+      "price": 46000
     },
     {
       "locIdx": 97,
@@ -4508,13 +4508,13 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 27000
+      "price": 29000
     }
   ],
   "Gold": [
     {
       "locIdx": 0,
-      "price": 26000
+      "price": 28000
     },
     {
       "locIdx": 11,
@@ -4866,7 +4866,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 29000
+      "price": 30000
     },
     {
       "locIdx": 27,
@@ -4910,7 +4910,7 @@ const pricingData = {
     },
     {
       "locIdx": 87,
-      "price": 29000
+      "price": 27000
     },
     {
       "locIdx": 97,
@@ -5068,7 +5068,7 @@ const pricingData = {
     },
     {
       "locIdx": 55,
-      "price": 7700
+      "price": 8100
     },
     {
       "locIdx": 58,
@@ -5114,7 +5114,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 8900
+      "price": 8500
     },
     {
       "locIdx": 23,
@@ -5154,7 +5154,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 8700
+      "price": 8900
     },
     {
       "locIdx": 65,
@@ -5178,7 +5178,7 @@ const pricingData = {
     },
     {
       "locIdx": 87,
-      "price": 8500
+      "price": 8900
     },
     {
       "locIdx": 97,
@@ -5186,7 +5186,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 8700
+      "price": 8500
     }
   ],
   "Aslarite": [
@@ -5266,7 +5266,7 @@ const pricingData = {
     },
     {
       "locIdx": 55,
-      "price": 9700
+      "price": 10000
     },
     {
       "locIdx": 56,
@@ -5336,7 +5336,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3800
+      "price": 3700
     },
     {
       "locIdx": 23,
@@ -5380,7 +5380,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 3500
+      "price": 4200
     },
     {
       "locIdx": 75,
@@ -5400,11 +5400,11 @@ const pricingData = {
     },
     {
       "locIdx": 102,
-      "price": 4100
+      "price": 3800
     },
     {
       "locIdx": 113,
-      "price": 3800
+      "price": 3500
     }
   ],
   "Copper": [
@@ -5486,7 +5486,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 3800
+      "price": 3700
     },
     {
       "locIdx": 105,
@@ -5552,7 +5552,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 3800
+      "price": 3600
     },
     {
       "locIdx": 75,
@@ -5576,7 +5576,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3500
+      "price": 4100
     }
   ],
   "Hephaestanite": [
@@ -5720,7 +5720,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 4800
+      "price": 5300
     },
     {
       "locIdx": 25,
@@ -5788,7 +5788,7 @@ const pricingData = {
     },
     {
       "locIdx": 63,
-      "price": 6000
+      "price": 5000
     },
     {
       "locIdx": 75,
@@ -5810,7 +5810,7 @@ const pricingData = {
   "Iron": [
     {
       "locIdx": 3,
-      "price": 2900
+      "price": 3500
     },
     {
       "locIdx": 5,
@@ -5826,7 +5826,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3300
+      "price": 3200
     },
     {
       "locIdx": 23,
@@ -5834,7 +5834,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 3300
+      "price": 3900
     },
     {
       "locIdx": 26,
@@ -5894,7 +5894,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 3300
+      "price": 3400
     },
     {
       "locIdx": 100,
@@ -5984,7 +5984,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 5400
+      "price": 5200
     },
     {
       "locIdx": 100,
@@ -5992,7 +5992,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 5500
+      "price": 5000
     },
     {
       "locIdx": 106,
@@ -6008,7 +6008,7 @@ const pricingData = {
     },
     {
       "locIdx": 112,
-      "price": 4700
+      "price": 4400
     }
   ],
   "Silicon": [
@@ -6030,7 +6030,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 2200
+      "price": 2800
     },
     {
       "locIdx": 36,
@@ -6074,7 +6074,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 2300
+      "price": 3100
     }
   ],
   "Astatine": [
@@ -6092,7 +6092,7 @@ const pricingData = {
     },
     {
       "locIdx": 53,
-      "price": 3900
+      "price": 3500
     },
     {
       "locIdx": 62,
@@ -6128,7 +6128,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 3600
+      "price": 3400
     },
     {
       "locIdx": 100,
@@ -6164,7 +6164,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3700
+      "price": 3100
     }
   ],
   "Tin": [
