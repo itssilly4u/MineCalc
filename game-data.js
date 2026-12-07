@@ -4198,7 +4198,7 @@ const pricingData = {
   "Stileron": [
     {
       "locIdx": 0,
-      "price": 150000
+      "price": 140000
     },
     {
       "locIdx": 15,
@@ -4358,7 +4358,7 @@ const pricingData = {
     },
     {
       "locIdx": 59,
-      "price": 88000
+      "price": 67000
     },
     {
       "locIdx": 60,
@@ -4388,7 +4388,7 @@ const pricingData = {
   "Ouratite": [
     {
       "locIdx": 0,
-      "price": 45000
+      "price": 46000
     },
     {
       "locIdx": 38,
@@ -4408,7 +4408,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 45000
+      "price": 46000
     },
     {
       "locIdx": 100,
@@ -4496,7 +4496,7 @@ const pricingData = {
     },
     {
       "locIdx": 75,
-      "price": 25000
+      "price": 22000
     },
     {
       "locIdx": 87,
@@ -4504,7 +4504,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 27000
+      "price": 28000
     },
     {
       "locIdx": 100,
@@ -4514,7 +4514,7 @@ const pricingData = {
   "Gold": [
     {
       "locIdx": 0,
-      "price": 28000
+      "price": 26000
     },
     {
       "locIdx": 11,
@@ -4682,7 +4682,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 27000
+      "price": 26000
     },
     {
       "locIdx": 47,
@@ -4820,7 +4820,7 @@ const pricingData = {
     },
     {
       "locIdx": 85,
-      "price": 22000
+      "price": 20000
     },
     {
       "locIdx": 86,
@@ -4914,7 +4914,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 28000
+      "price": 29000
     },
     {
       "locIdx": 100,
@@ -5068,7 +5068,7 @@ const pricingData = {
     },
     {
       "locIdx": 55,
-      "price": 8100
+      "price": 8000
     },
     {
       "locIdx": 58,
@@ -5146,7 +5146,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 8300
+      "price": 8700
     },
     {
       "locIdx": 47,
@@ -5266,11 +5266,11 @@ const pricingData = {
     },
     {
       "locIdx": 55,
-      "price": 10000
+      "price": 11000
     },
     {
       "locIdx": 56,
-      "price": 9500
+      "price": 9400
     },
     {
       "locIdx": 62,
@@ -5298,7 +5298,7 @@ const pricingData = {
     },
     {
       "locIdx": 75,
-      "price": 9200
+      "price": 8200
     },
     {
       "locIdx": 84,
@@ -5400,7 +5400,7 @@ const pricingData = {
     },
     {
       "locIdx": 102,
-      "price": 3800
+      "price": 4600
     },
     {
       "locIdx": 113,
@@ -5486,7 +5486,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 3700
+      "price": 4300
     },
     {
       "locIdx": 105,
@@ -5524,7 +5524,7 @@ const pricingData = {
     },
     {
       "locIdx": 32,
-      "price": 4400
+      "price": 3900
     },
     {
       "locIdx": 36,
@@ -5618,7 +5618,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 4600
+      "price": 4400
     },
     {
       "locIdx": 47,
@@ -5678,7 +5678,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 5300
+      "price": 4700
     },
     {
       "locIdx": 100,
@@ -5910,7 +5910,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3100
+      "price": 3200
     }
   ],
   "Quartz": [
@@ -5984,7 +5984,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 5200
+      "price": 4100
     },
     {
       "locIdx": 100,
@@ -5992,7 +5992,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 5000
+      "price": 5500
     },
     {
       "locIdx": 106,
@@ -6008,7 +6008,7 @@ const pricingData = {
     },
     {
       "locIdx": 112,
-      "price": 4400
+      "price": 4700
     }
   ],
   "Silicon": [
@@ -6088,7 +6088,7 @@ const pricingData = {
     },
     {
       "locIdx": 51,
-      "price": 3300
+      "price": 3600
     },
     {
       "locIdx": 53,
@@ -6128,7 +6128,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 3400
+      "price": 3600
     },
     {
       "locIdx": 100,
@@ -6164,7 +6164,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3100
+      "price": 3700
     }
   ],
   "Tin": [
