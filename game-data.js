@@ -4392,7 +4392,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 46000
+      "price": 45000
     },
     {
       "locIdx": 62,
@@ -4412,7 +4412,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 45000
+      "price": 46000
     }
   ],
   "Lindinium": [
@@ -4438,7 +4438,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 51000
+      "price": 50000
     }
   ],
   "Taranite": [
@@ -4508,13 +4508,13 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 27000
+      "price": 29000
     }
   ],
   "Gold": [
     {
       "locIdx": 0,
-      "price": 26000
+      "price": 27000
     },
     {
       "locIdx": 11,
@@ -4682,7 +4682,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 26000
+      "price": 27000
     },
     {
       "locIdx": 47,
@@ -5068,7 +5068,7 @@ const pricingData = {
     },
     {
       "locIdx": 55,
-      "price": 8400
+      "price": 7700
     },
     {
       "locIdx": 58,
@@ -5186,7 +5186,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 8500
+      "price": 9000
     }
   ],
   "Aslarite": [
@@ -5266,7 +5266,7 @@ const pricingData = {
     },
     {
       "locIdx": 55,
-      "price": 9600
+      "price": 10000
     },
     {
       "locIdx": 56,
@@ -5380,7 +5380,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 4000
+      "price": 3600
     },
     {
       "locIdx": 75,
@@ -5446,7 +5446,7 @@ const pricingData = {
     },
     {
       "locIdx": 63,
-      "price": 3800
+      "price": 3900
     },
     {
       "locIdx": 64,
@@ -5498,7 +5498,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 4700
+      "price": 4000
     }
   ],
   "Corundum": [
@@ -5552,7 +5552,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 4100
+      "price": 4000
     },
     {
       "locIdx": 75,
@@ -5618,7 +5618,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 4400
+      "price": 4600
     },
     {
       "locIdx": 47,
@@ -5654,7 +5654,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 4600
+      "price": 4400
     },
     {
       "locIdx": 75,
@@ -5788,7 +5788,7 @@ const pricingData = {
     },
     {
       "locIdx": 63,
-      "price": 6100
+      "price": 5000
     },
     {
       "locIdx": 75,
@@ -5810,11 +5810,11 @@ const pricingData = {
   "Iron": [
     {
       "locIdx": 3,
-      "price": 3500
+      "price": 2700
     },
     {
       "locIdx": 5,
-      "price": 3400
+      "price": 3500
     },
     {
       "locIdx": 7,
@@ -5822,7 +5822,7 @@ const pricingData = {
     },
     {
       "locIdx": 9,
-      "price": 2700
+      "price": 3500
     },
     {
       "locIdx": 13,
@@ -5834,7 +5834,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 3900
+      "price": 3400
     },
     {
       "locIdx": 26,
@@ -5910,7 +5910,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3700
+      "price": 3100
     }
   ],
   "Quartz": [
@@ -6074,7 +6074,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 2400
+      "price": 2300
     }
   ],
   "Astatine": [
@@ -6144,7 +6144,7 @@ const pricingData = {
     },
     {
       "locIdx": 107,
-      "price": 3300
+      "price": 3500
     },
     {
       "locIdx": 108,
