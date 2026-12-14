@@ -4242,7 +4242,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 130000
+      "price": 140000
     },
     {
       "locIdx": 71,
@@ -4314,7 +4314,7 @@ const pricingData = {
   "Riccite": [
     {
       "locIdx": 0,
-      "price": 72000
+      "price": 74000
     },
     {
       "locIdx": 15,
@@ -4358,7 +4358,7 @@ const pricingData = {
     },
     {
       "locIdx": 59,
-      "price": 67000
+      "price": 91000
     },
     {
       "locIdx": 60,
@@ -4404,7 +4404,7 @@ const pricingData = {
     },
     {
       "locIdx": 87,
-      "price": 46000
+      "price": 43000
     },
     {
       "locIdx": 97,
@@ -4438,7 +4438,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 50000
+      "price": 51000
     }
   ],
   "Taranite": [
@@ -4504,17 +4504,17 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 28000
+      "price": 27000
     },
     {
       "locIdx": 100,
-      "price": 29000
+      "price": 28000
     }
   ],
   "Gold": [
     {
       "locIdx": 0,
-      "price": 26000
+      "price": 27000
     },
     {
       "locIdx": 11,
@@ -4588,7 +4588,7 @@ const pricingData = {
     },
     {
       "locIdx": 15,
-      "price": 70000
+      "price": 71000
     },
     {
       "locIdx": 25,
@@ -4646,7 +4646,7 @@ const pricingData = {
     },
     {
       "locIdx": 21,
-      "price": 27000
+      "price": 25000
     },
     {
       "locIdx": 23,
@@ -4666,7 +4666,7 @@ const pricingData = {
     },
     {
       "locIdx": 32,
-      "price": 27000
+      "price": 25000
     },
     {
       "locIdx": 35,
@@ -4682,7 +4682,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 27000
+      "price": 25000
     },
     {
       "locIdx": 47,
@@ -4784,7 +4784,7 @@ const pricingData = {
     },
     {
       "locIdx": 37,
-      "price": 21000
+      "price": 24000
     },
     {
       "locIdx": 38,
@@ -4796,7 +4796,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 16940
+      "price": 20000
     },
     {
       "locIdx": 69,
@@ -4816,15 +4816,15 @@ const pricingData = {
     },
     {
       "locIdx": 84,
-      "price": 19000
+      "price": 23000
     },
     {
       "locIdx": 85,
-      "price": 21000
+      "price": 22000
     },
     {
       "locIdx": 86,
-      "price": 20000
+      "price": 22000
     },
     {
       "locIdx": 87,
@@ -4866,7 +4866,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 30000
+      "price": 29000
     },
     {
       "locIdx": 27,
@@ -4878,7 +4878,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 31000
+      "price": 34000
     },
     {
       "locIdx": 37,
@@ -4886,7 +4886,7 @@ const pricingData = {
     },
     {
       "locIdx": 41,
-      "price": 35000
+      "price": 33000
     },
     {
       "locIdx": 49,
@@ -4894,7 +4894,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 27000
+      "price": 28000
     },
     {
       "locIdx": 64,
@@ -4910,11 +4910,11 @@ const pricingData = {
     },
     {
       "locIdx": 87,
-      "price": 27000
+      "price": 29000
     },
     {
       "locIdx": 97,
-      "price": 29000
+      "price": 28000
     },
     {
       "locIdx": 100,
@@ -5040,7 +5040,7 @@ const pricingData = {
     },
     {
       "locIdx": 29,
-      "price": 7700
+      "price": 10000
     },
     {
       "locIdx": 32,
@@ -5060,15 +5060,15 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 8300
+      "price": 8000
     },
     {
       "locIdx": 47,
-      "price": 9200
+      "price": 7700
     },
     {
       "locIdx": 55,
-      "price": 7700
+      "price": 8200
     },
     {
       "locIdx": 58,
@@ -5118,7 +5118,7 @@ const pricingData = {
     },
     {
       "locIdx": 23,
-      "price": 9200
+      "price": 8900
     },
     {
       "locIdx": 24,
@@ -5126,7 +5126,7 @@ const pricingData = {
     },
     {
       "locIdx": 26,
-      "price": 8700
+      "price": 8400
     },
     {
       "locIdx": 32,
@@ -5142,7 +5142,7 @@ const pricingData = {
     },
     {
       "locIdx": 37,
-      "price": 9700
+      "price": 8100
     },
     {
       "locIdx": 38,
@@ -5178,7 +5178,7 @@ const pricingData = {
     },
     {
       "locIdx": 87,
-      "price": 8900
+      "price": 8500
     },
     {
       "locIdx": 97,
@@ -5186,7 +5186,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 9000
+      "price": 8800
     }
   ],
   "Aslarite": [
@@ -5230,7 +5230,7 @@ const pricingData = {
     },
     {
       "locIdx": 21,
-      "price": 9200
+      "price": 8800
     },
     {
       "locIdx": 23,
@@ -5254,7 +5254,7 @@ const pricingData = {
     },
     {
       "locIdx": 37,
-      "price": 10000
+      "price": 8500
     },
     {
       "locIdx": 38,
@@ -5262,7 +5262,7 @@ const pricingData = {
     },
     {
       "locIdx": 47,
-      "price": 200
+      "price": 9200
     },
     {
       "locIdx": 55,
@@ -5306,7 +5306,7 @@ const pricingData = {
     },
     {
       "locIdx": 85,
-      "price": 10000
+      "price": 9700
     },
     {
       "locIdx": 86,
@@ -5336,11 +5336,11 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3700
+      "price": 3800
     },
     {
       "locIdx": 23,
-      "price": 3500
+      "price": 3800
     },
     {
       "locIdx": 24,
@@ -5356,7 +5356,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 3600
+      "price": 3400
     },
     {
       "locIdx": 38,
@@ -5380,7 +5380,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 4000
+      "price": 3900
     },
     {
       "locIdx": 75,
@@ -5400,11 +5400,11 @@ const pricingData = {
     },
     {
       "locIdx": 102,
-      "price": 3800
+      "price": 4000
     },
     {
       "locIdx": 113,
-      "price": 3800
+      "price": 4300
     }
   ],
   "Copper": [
@@ -5422,7 +5422,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 4200
+      "price": 3700
     },
     {
       "locIdx": 37,
@@ -5442,11 +5442,11 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 3780
+      "price": 3700
     },
     {
       "locIdx": 63,
-      "price": 3800
+      "price": 3900
     },
     {
       "locIdx": 64,
@@ -5486,7 +5486,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 3600
+      "price": 3900
     },
     {
       "locIdx": 105,
@@ -5552,7 +5552,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 4100
+      "price": 3700
     },
     {
       "locIdx": 75,
@@ -5576,7 +5576,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 4100
+      "price": 4000
     }
   ],
   "Hephaestanite": [
@@ -5626,7 +5626,7 @@ const pricingData = {
     },
     {
       "locIdx": 56,
-      "price": 4700
+      "price": 4800
     },
     {
       "locIdx": 58,
@@ -5654,7 +5654,7 @@ const pricingData = {
     },
     {
       "locIdx": 74,
-      "price": 4600
+      "price": 4300
     },
     {
       "locIdx": 75,
@@ -5662,7 +5662,7 @@ const pricingData = {
     },
     {
       "locIdx": 86,
-      "price": 4700
+      "price": 4800
     },
     {
       "locIdx": 87,
@@ -5670,7 +5670,7 @@ const pricingData = {
     },
     {
       "locIdx": 93,
-      "price": 4500
+      "price": 5500
     },
     {
       "locIdx": 94,
@@ -5678,7 +5678,7 @@ const pricingData = {
     },
     {
       "locIdx": 97,
-      "price": 5100
+      "price": 4700
     },
     {
       "locIdx": 100,
@@ -5716,11 +5716,11 @@ const pricingData = {
     },
     {
       "locIdx": 23,
-      "price": 5100
+      "price": 5200
     },
     {
       "locIdx": 24,
-      "price": 5700
+      "price": 4800
     },
     {
       "locIdx": 25,
@@ -5736,11 +5736,11 @@ const pricingData = {
     },
     {
       "locIdx": 29,
-      "price": 5200
+      "price": 5100
     },
     {
       "locIdx": 32,
-      "price": 5200
+      "price": 5100
     },
     {
       "locIdx": 35,
@@ -5752,7 +5752,7 @@ const pricingData = {
     },
     {
       "locIdx": 37,
-      "price": 5100
+      "price": 5200
     },
     {
       "locIdx": 40,
@@ -5788,7 +5788,7 @@ const pricingData = {
     },
     {
       "locIdx": 63,
-      "price": 6000
+      "price": 5400
     },
     {
       "locIdx": 75,
@@ -5814,11 +5814,11 @@ const pricingData = {
     },
     {
       "locIdx": 5,
-      "price": 3500
+      "price": 3200
     },
     {
       "locIdx": 7,
-      "price": 2760
+      "price": 3500
     },
     {
       "locIdx": 9,
@@ -5826,7 +5826,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3200
+      "price": 3100
     },
     {
       "locIdx": 23,
@@ -5834,11 +5834,11 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 3400
+      "price": 3600
     },
     {
       "locIdx": 26,
-      "price": 3800
+      "price": 3700
     },
     {
       "locIdx": 29,
@@ -5894,7 +5894,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 3300
+      "price": 3500
     },
     {
       "locIdx": 100,
@@ -5910,7 +5910,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3100
+      "price": 3900
     }
   ],
   "Quartz": [
@@ -5984,7 +5984,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 4100
+      "price": 4200
     },
     {
       "locIdx": 100,
@@ -6030,7 +6030,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 2800
+      "price": 2900
     },
     {
       "locIdx": 36,
@@ -6088,7 +6088,7 @@ const pricingData = {
     },
     {
       "locIdx": 51,
-      "price": 3900
+      "price": 3300
     },
     {
       "locIdx": 53,
@@ -6136,7 +6136,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 3700
+      "price": 3200
     },
     {
       "locIdx": 106,
@@ -6152,7 +6152,7 @@ const pricingData = {
     },
     {
       "locIdx": 109,
-      "price": 3100
+      "price": 3500
     },
     {
       "locIdx": 111,
@@ -6160,7 +6160,7 @@ const pricingData = {
     },
     {
       "locIdx": 112,
-      "price": 3400
+      "price": 3300
     },
     {
       "locIdx": 113,
@@ -6178,7 +6178,7 @@ const pricingData = {
     },
     {
       "locIdx": 21,
-      "price": 3800
+      "price": 3000
     },
     {
       "locIdx": 23,
@@ -6218,7 +6218,7 @@ const pricingData = {
     },
     {
       "locIdx": 47,
-      "price": 3000
+      "price": 3800
     },
     {
       "locIdx": 62,
@@ -6255,10 +6255,6 @@ const pricingData = {
     {
       "locIdx": 102,
       "price": 4500
-    },
-    {
-      "locIdx": 103,
-      "price": 4000
     },
     {
       "locIdx": 110,
