@@ -5114,7 +5114,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 8500
+      "price": 9200
     },
     {
       "locIdx": 23,
@@ -5226,7 +5226,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 10000
+      "price": 9900
     },
     {
       "locIdx": 21,
@@ -5404,7 +5404,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 4000
+      "price": 4300
     }
   ],
   "Copper": [
@@ -5576,7 +5576,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 4000
+      "price": 4100
     }
   ],
   "Hephaestanite": [
@@ -5826,7 +5826,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3300
+      "price": 3200
     },
     {
       "locIdx": 23,
@@ -5910,7 +5910,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3400
+      "price": 3300
     }
   ],
   "Quartz": [
@@ -6088,7 +6088,7 @@ const pricingData = {
     },
     {
       "locIdx": 51,
-      "price": 3300
+      "price": 3700
     },
     {
       "locIdx": 53,
@@ -6104,7 +6104,7 @@ const pricingData = {
     },
     {
       "locIdx": 65,
-      "price": 3500
+      "price": 3400
     },
     {
       "locIdx": 71,
@@ -6164,7 +6164,7 @@ const pricingData = {
     },
     {
       "locIdx": 113,
-      "price": 3100
+      "price": 3700
     }
   ],
   "Tin": [
