@@ -4198,7 +4198,7 @@ const pricingData = {
   "Stileron": [
     {
       "locIdx": 0,
-      "price": 160000
+      "price": 140000
     },
     {
       "locIdx": 15,
@@ -5016,7 +5016,7 @@ const pricingData = {
   "Titanium": [
     {
       "locIdx": 0,
-      "price": 7300
+      "price": 7400
     },
     {
       "locIdx": 13,
@@ -5134,7 +5134,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 8700
+      "price": 8300
     },
     {
       "locIdx": 36,
@@ -5332,7 +5332,7 @@ const pricingData = {
   "Aluminium": [
     {
       "locIdx": 0,
-      "price": 3200
+      "price": 3300
     },
     {
       "locIdx": 13,
@@ -5340,7 +5340,7 @@ const pricingData = {
     },
     {
       "locIdx": 23,
-      "price": 3700
+      "price": 3600
     },
     {
       "locIdx": 24,
@@ -5400,7 +5400,7 @@ const pricingData = {
     },
     {
       "locIdx": 102,
-      "price": 4400
+      "price": 3500
     },
     {
       "locIdx": 113,
@@ -5610,7 +5610,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 4600
+      "price": 4500
     },
     {
       "locIdx": 36,
@@ -5818,7 +5818,7 @@ const pricingData = {
     },
     {
       "locIdx": 7,
-      "price": 3500
+      "price": 2900
     },
     {
       "locIdx": 9,
