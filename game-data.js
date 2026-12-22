@@ -4574,7 +4574,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 31000
+      "price": 30000
     },
     {
       "locIdx": 111,
@@ -4666,7 +4666,7 @@ const pricingData = {
     },
     {
       "locIdx": 32,
-      "price": 27000
+      "price": 25000
     },
     {
       "locIdx": 35,
@@ -4748,7 +4748,7 @@ const pricingData = {
   "Beryl": [
     {
       "locIdx": 9,
-      "price": 20000
+      "price": 19000
     },
     {
       "locIdx": 21,
@@ -4816,7 +4816,7 @@ const pricingData = {
     },
     {
       "locIdx": 84,
-      "price": 22000
+      "price": 19000
     },
     {
       "locIdx": 85,
@@ -4878,7 +4878,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 29000
+      "price": 32000
     },
     {
       "locIdx": 37,
@@ -5122,7 +5122,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 8700
+      "price": 8600
     },
     {
       "locIdx": 26,
@@ -5138,7 +5138,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 8700
+      "price": 8500
     },
     {
       "locIdx": 37,
@@ -5238,7 +5238,7 @@ const pricingData = {
     },
     {
       "locIdx": 29,
-      "price": 7700
+      "price": 9200
     },
     {
       "locIdx": 32,
@@ -5250,7 +5250,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 9200
+      "price": 9100
     },
     {
       "locIdx": 37,
@@ -5270,7 +5270,7 @@ const pricingData = {
     },
     {
       "locIdx": 56,
-      "price": 11000
+      "price": 10000
     },
     {
       "locIdx": 62,
@@ -5356,7 +5356,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 3500
+      "price": 3600
     },
     {
       "locIdx": 38,
@@ -5396,7 +5396,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 3700
+      "price": 3800
     },
     {
       "locIdx": 102,
@@ -5486,7 +5486,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 3600
+      "price": 4400
     },
     {
       "locIdx": 105,
@@ -5586,7 +5586,7 @@ const pricingData = {
     },
     {
       "locIdx": 21,
-      "price": 4600
+      "price": 4400
     },
     {
       "locIdx": 23,
@@ -5602,7 +5602,7 @@ const pricingData = {
     },
     {
       "locIdx": 29,
-      "price": 4600
+      "price": 4500
     },
     {
       "locIdx": 32,
@@ -5614,7 +5614,7 @@ const pricingData = {
     },
     {
       "locIdx": 36,
-      "price": 4600
+      "price": 4300
     },
     {
       "locIdx": 38,
@@ -5646,7 +5646,7 @@ const pricingData = {
     },
     {
       "locIdx": 68,
-      "price": 5600
+      "price": 4500
     },
     {
       "locIdx": 70,
@@ -5674,7 +5674,7 @@ const pricingData = {
     },
     {
       "locIdx": 94,
-      "price": 5700
+      "price": 4500
     },
     {
       "locIdx": 97,
@@ -5720,7 +5720,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 5200
+      "price": 5700
     },
     {
       "locIdx": 25,
@@ -5736,7 +5736,7 @@ const pricingData = {
     },
     {
       "locIdx": 29,
-      "price": 5100
+      "price": 5200
     },
     {
       "locIdx": 32,
@@ -5804,7 +5804,7 @@ const pricingData = {
     },
     {
       "locIdx": 100,
-      "price": 4800
+      "price": 5100
     }
   ],
   "Iron": [
@@ -5822,7 +5822,7 @@ const pricingData = {
     },
     {
       "locIdx": 9,
-      "price": 3500
+      "price": 3200
     },
     {
       "locIdx": 13,
@@ -5834,7 +5834,7 @@ const pricingData = {
     },
     {
       "locIdx": 24,
-      "price": 3900
+      "price": 3700
     },
     {
       "locIdx": 26,
@@ -5992,7 +5992,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 4900
+      "price": 4000
     },
     {
       "locIdx": 106,
@@ -6104,7 +6104,7 @@ const pricingData = {
     },
     {
       "locIdx": 65,
-      "price": 3300
+      "price": 3400
     },
     {
       "locIdx": 71,
@@ -6136,7 +6136,7 @@ const pricingData = {
     },
     {
       "locIdx": 103,
-      "price": 3700
+      "price": 3600
     },
     {
       "locIdx": 106,
