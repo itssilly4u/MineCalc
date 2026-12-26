@@ -4218,7 +4218,7 @@ const pricingData = {
     },
     {
       "locIdx": 30,
-      "price": 140000
+      "price": 150000
     },
     {
       "locIdx": 38,
