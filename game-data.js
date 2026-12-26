@@ -4748,7 +4748,7 @@ const pricingData = {
   "Beryl": [
     {
       "locIdx": 9,
-      "price": 19000
+      "price": 18000
     },
     {
       "locIdx": 21,
@@ -4874,7 +4874,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 29000
+      "price": 30000
     },
     {
       "locIdx": 36,
@@ -4894,7 +4894,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 29000
+      "price": 27000
     },
     {
       "locIdx": 64,
@@ -5064,7 +5064,7 @@ const pricingData = {
     },
     {
       "locIdx": 47,
-      "price": 7700
+      "price": 9200
     },
     {
       "locIdx": 55,
@@ -5134,7 +5134,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 8700
+      "price": 8400
     },
     {
       "locIdx": 36,
@@ -5154,7 +5154,7 @@ const pricingData = {
     },
     {
       "locIdx": 62,
-      "price": 8900
+      "price": 8600
     },
     {
       "locIdx": 65,
@@ -5222,7 +5222,7 @@ const pricingData = {
   "Agricium": [
     {
       "locIdx": 3,
-      "price": 9800
+      "price": 9900
     },
     {
       "locIdx": 13,
@@ -5400,7 +5400,7 @@ const pricingData = {
     },
     {
       "locIdx": 102,
-      "price": 4600
+      "price": 3500
     },
     {
       "locIdx": 113,
@@ -5610,7 +5610,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 4400
+      "price": 4600
     },
     {
       "locIdx": 36,
@@ -5744,7 +5744,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 5200
+      "price": 5000
     },
     {
       "locIdx": 36,
@@ -5810,7 +5810,7 @@ const pricingData = {
   "Iron": [
     {
       "locIdx": 3,
-      "price": 3500
+      "price": 2900
     },
     {
       "locIdx": 5,
@@ -5818,11 +5818,11 @@ const pricingData = {
     },
     {
       "locIdx": 7,
-      "price": 2900
+      "price": 3500
     },
     {
       "locIdx": 9,
-      "price": 3200
+      "price": 3500
     },
     {
       "locIdx": 13,
@@ -6030,7 +6030,7 @@ const pricingData = {
     },
     {
       "locIdx": 35,
-      "price": 2900
+      "price": 2800
     },
     {
       "locIdx": 36,
