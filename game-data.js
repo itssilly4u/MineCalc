@@ -4222,7 +4222,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 100000
+      "price": 110000
     },
     {
       "locIdx": 41,
@@ -4358,7 +4358,7 @@ const pricingData = {
     },
     {
       "locIdx": 59,
-      "price": 84000
+      "price": 67000
     },
     {
       "locIdx": 60,
@@ -4682,7 +4682,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 25000
+      "price": 27000
     },
     {
       "locIdx": 47,
@@ -5674,7 +5674,7 @@ const pricingData = {
     },
     {
       "locIdx": 94,
-      "price": 6000
+      "price": 4500
     },
     {
       "locIdx": 97,
