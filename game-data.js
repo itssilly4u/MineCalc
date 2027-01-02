@@ -4596,7 +4596,7 @@ const pricingData = {
     },
     {
       "locIdx": 27,
-      "price": 64000
+      "price": 63000
     },
     {
       "locIdx": 38,
@@ -4682,7 +4682,7 @@ const pricingData = {
     },
     {
       "locIdx": 38,
-      "price": 27000
+      "price": 25000
     },
     {
       "locIdx": 47,
@@ -4816,7 +4816,7 @@ const pricingData = {
     },
     {
       "locIdx": 84,
-      "price": 19000
+      "price": 22000
     },
     {
       "locIdx": 85,
@@ -4870,7 +4870,7 @@ const pricingData = {
     },
     {
       "locIdx": 27,
-      "price": 29000
+      "price": 30000
     },
     {
       "locIdx": 35,
@@ -5020,7 +5020,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 8200
+      "price": 8300
     },
     {
       "locIdx": 21,
@@ -5114,7 +5114,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 8500
+      "price": 9100
     },
     {
       "locIdx": 23,
@@ -5270,7 +5270,7 @@ const pricingData = {
     },
     {
       "locIdx": 56,
-      "price": 9400
+      "price": 10000
     },
     {
       "locIdx": 62,
@@ -5336,7 +5336,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3800
+      "price": 3600
     },
     {
       "locIdx": 23,
@@ -5814,7 +5814,7 @@ const pricingData = {
     },
     {
       "locIdx": 5,
-      "price": 3100
+      "price": 3500
     },
     {
       "locIdx": 7,
@@ -5826,7 +5826,7 @@ const pricingData = {
     },
     {
       "locIdx": 13,
-      "price": 3100
+      "price": 3200
     },
     {
       "locIdx": 23,
@@ -6008,7 +6008,7 @@ const pricingData = {
     },
     {
       "locIdx": 112,
-      "price": 4709
+      "price": 4700
     }
   ],
   "Silicon": [
@@ -6104,7 +6104,7 @@ const pricingData = {
     },
     {
       "locIdx": 65,
-      "price": 3300
+      "price": 3900
     },
     {
       "locIdx": 71,
@@ -6128,7 +6128,7 @@ const pricingData = {
     },
     {
       "locIdx": 98,
-      "price": 4000
+      "price": 3400
     },
     {
       "locIdx": 100,
